@@ -1,0 +1,107 @@
+{
+  "weightsNote": "Rough starting weights: value of one point of each stat (one rating point for hit, crit and so on). Edit them to match your own sims.",
+  "weights": {
+    "paladin": {
+      "prot": {"2": 1, "22": 1.2, "27": 0.04, "28": 0.04, "25": 0.9, "26": 0.7, "23": 0.5, "24": 0.3, "5": 0.35, "9": 0.35, "0": 0.3, "1": 0.4, "3": 0.15, "17": 0.4, "21": 0.4, "31": 0.2},
+      "ret": {"0": 1, "1": 0.7, "14": 0.5, "18": 0.9, "17": 1.2, "21": 1, "19": 0.8, "5": 0.3, "9": 0.3, "3": 0.15, "2": 0.05, "dps": 5}
+    },
+    "mage": {
+      "fire": {"5": 1, "7": 1, "3": 0.35, "13": 0.05, "18": 0.7, "17": 1.2, "19": 0.6, "12": 0.5, "31": 0.3, "2": 0.05},
+      "arcane": {"5": 1, "6": 1, "3": 0.55, "13": 0.08, "18": 0.55, "17": 1.2, "19": 0.7, "12": 0.5, "31": 0.35, "2": 0.05}
+    },
+    "druid": {
+      "bear": {"2": 1, "27": 0.08, "28": 0.08, "1": 0.6, "22": 1, "25": 0.9, "0": 0.35, "16": 0.15, "14": 0.15, "17": 0.4, "21": 0.4, "18": 0.2, "dps": 1.5},
+      "cat": {"0": 1, "1": 1, "14": 0.45, "16": 0.45, "18": 0.9, "17": 1.1, "21": 1, "19": 0.6, "20": 0.3, "2": 0.05, "dps": 4}
+    }
+  },
+  "choices": {
+    "paladin": [
+      {"quest": "Greater Friend of the Library", "options": ["Museum Keeper's Chain", "Antique Bulwark"], "pick": "Museum Keeper's Chain", "why": "A neck slot is harder to fill than a shield, and the Bulwark is only a fallback for Prot."},
+      {"quest": "In Dreams", "options": ["Mark of Fordring", "Ornate Adamantium Breastplate"], "pick": "Mark of Fordring", "why": "Best Ret neck; the breastplate is only an Alt for Prot."},
+      {"quest": "Falrin's Vendetta", "options": ["Beads of Ogre Might", "Beads of Ogre Mojo"], "pick": "Beads of Ogre Might", "why": "Both are only Alts. Might if you're playing Ret, Mojo if Prot."},
+      {"quest": "General Drakkisath's Demise", "options": ["Blackhand's Breadth", "Mark of Tyranny"], "pick": "Mark of Tyranny", "why": "Prot is your main spec. Take Blackhand's Breadth if you've settled on Ret."}
+    ],
+    "mage": [
+      {"quest": "Destroy Morphaz", "options": ["Fire Ruby", "Arcane Crystal Pendant"], "pick": "Fire Ruby", "why": "Fire is the main spec and a trinket is harder to replace than a neck."},
+      {"quest": "General Drakkisath's Demise", "options": ["Eye of the Beast", "Blackhand's Breadth", "Mark of Tyranny"], "pick": "Eye of the Beast", "why": "Best trinket for both specs."}
+    ],
+    "druid": [
+      {"quest": "In Dreams", "options": ["Mark of Fordring"], "pick": "Mark of Fordring", "why": "The only reward on your list from this quest; take it for Cat."},
+      {"quest": "Falrin's Vendetta", "options": ["Beads of Ogre Might"], "pick": "Beads of Ogre Might", "why": "Cat Alt neck; the other rewards aren't on your list."},
+      {"quest": "General Drakkisath's Demise", "options": ["Mark of Tyranny"], "pick": "Mark of Tyranny", "why": "Bear Alt trinket; the other rewards aren't on your list."}
+    ]
+  },
+  "chains": {
+    "Mark of Fordring": "End of the long Tirion Fordring chain (Eastern and Western Plaguelands), including a Stratholme visit.",
+    "Ornate Adamantium Breastplate": "End of the long Tirion Fordring chain (Eastern and Western Plaguelands), including a Stratholme visit.",
+    "Blackhand's Breadth": "Starts from General Drakkisath's Command (drops in Lower Blackrock Spire); needs UBRS access to kill Drakkisath.",
+    "Mark of Tyranny": "Starts from General Drakkisath's Command (drops in Lower Blackrock Spire); needs UBRS access to kill Drakkisath.",
+    "Eye of the Beast": "Starts from General Drakkisath's Command (drops in Lower Blackrock Spire); needs UBRS access to kill Drakkisath.",
+    "Ouroboros Ring": "Blackmaw Hold chain that starts around level 47; needs Timbermaw at Neutral.",
+    "Cleansed Vilebranch Medallion": "Saving Sharpbeak is the end of a short Hinterlands chain from the Aerie Peak gryphon master area.",
+    "Cleansed Vilebranch Icon": "Saving Sharpbeak is the end of a short Hinterlands chain from the Aerie Peak gryphon master area.",
+    "Museum Keeper's Chain": "Library turn-in quests in Stormwind; the top tier needs a big pile of books, so start early.",
+    "Antique Bulwark": "Library turn-in quests in Stormwind; the top tier needs a big pile of books, so start early.",
+    "Royal Seal of Eldre'Thalas": "Class book quest from Dire Maul; the book drops anywhere in Dire Maul and is turned in at the library."
+  },
+  "reps": [
+    {"id": "argent-dawn", "faction": "Argent Dawn", "unlocks": [
+      {"level": 6, "what": "Hallowed Brazier (about 127g) for T0.5 stage 4", "classes": ["paladin", "mage", "druid"]}
+    ]},
+    {"id": "timbermaw", "faction": "Timbermaw Hold", "unlocks": [
+      {"level": 4, "what": "Blackmaw Reclamation chain: Ouroboros Ring", "classes": ["druid"]},
+      {"level": 6, "what": "Pattern: Might of the Timbermaw (Leatherworking 265)", "classes": ["druid"]},
+      {"level": 7, "what": "Pattern: Mantle of the Timbermaw (Tailoring 290)", "classes": ["mage"]},
+      {"level": 7, "what": "Pattern: Timbermaw Brawlers (Leatherworking 295)", "classes": ["druid"]},
+      {"level": 0, "what": "Timbermaw Tunic and Dire Warbear patterns from Meilosh: standing needed not confirmed", "classes": ["druid"]}
+    ]}
+  ],
+  "t05": {
+    "intro": "Starts at level 58 with Deliana (Ironforge) or Mokvar (Orgrimmar). You only need the Tier 0 pieces each stage upgrades. Deliana and Mokvar also sell every spec version of each piece, so you can buy your off-spec set; the price isn't confirmed.",
+    "estimate": "Gold figures from quests are fixed. Auction house prices are rough guesses and vary a lot by realm and week.",
+    "stages": [
+      {"name": "An Earnest Proposition", "slots": ["Wrists"],
+       "quests": "An Earnest Proposition, A Supernatural Device, The Ectoplasmic Distiller, Hunting for Ectoplasm, A Portable Power Source, A Shifty Merchant",
+       "gold": [100, 100], "goldNote": "20g turn-in, 40g to Mux, 40g for Vi'el's Fel Elemental Rod (reportedly 50g once you have the quest)",
+       "mats": [["Delicate Arcanite Converter", 1, 20, 40], ["Greater Eternal Essence", 4, 5, 10], ["Stonescale Oil", 10, 0.5, 1.5], ["Goblin Rocket Fuel", 1, 1, 3], ["Volcanic Ash", 25, 0, 0], ["Winterspring Blood Sample (Alliance)", 15, 0, 0], ["Scorched, Frozen and Stable Ectoplasm", 36, 0, 0], ["Magma Core (Magma Lord Bokk)", 1, 0, 0]],
+       "where": "Magma Lord Bokk (Burning Steppes), Vi'el (Darkwhisper Gorge, Winterspring), ectoplasm ghosts in Silithus, Winterspring and Eastern Plaguelands"},
+      {"name": "Just Compensation", "slots": ["Hands", "Waist"],
+       "quests": "Just Compensation", "gold": [0, 80], "goldNote": "Sources disagree: one table says 80g, the total elsewhere implies none",
+       "mats": [], "where": "Turn in once Mux has built the Ghost Revealer"},
+      {"name": "Anthion's Parting Words", "slots": ["Shoulders", "Legs", "Feet"],
+       "quests": "In Search of Anthion, Dead Man's Plea, Proof of Life, Anthion's Strange Request, Anthion's Old Friend, Falrin's Vendetta, The Instigator's Enchantment, The Challenge, Anthion's Parting Words",
+       "gold": [0, 0], "goldNote": "",
+       "mats": [["Dark Iron Bar", 3, 3, 8], ["Enchanted Leather", 20, 1, 2], ["Mooncloth", 3, 4, 10], ["Cured Rugged Hide", 4, 4, 10], ["Dark Rune", 4, 1, 3], ["Large Brilliant Shard", 8, 2, 5], ["Ogre Warbeads (Dire Maul)", 25, 0, 0], ["Jeering Spectre's Essence (Dire Maul West)", 1, 0, 0]],
+       "where": "Baron Rivendare in Stratholme inside 45 minutes (free Ysida Harmon), Dire Maul library and Falrin Treeshaper, Ring of Law in Blackrock Depths (Theldren)"},
+      {"name": "Saving the Best for Last", "slots": ["Head", "Chest"],
+       "quests": "Bodley's Unfortunate Fate, Three Kings of Flame, Components of Importance, both halves of Lord Valthalak's Amulet, I See Alcaz Island In Your Future..., Final Preparations, Mea Culpa Lord Valthalak, Saving the Best for Last",
+       "gold": [127, 127], "goldNote": "Hallowed Brazier from the Argent Dawn quartermaster (needs Honored)",
+       "mats": [["Flask of Supreme Power", 1, 25, 50], ["Bloodkelp (Alcaz Island)", 20, 0, 0], ["Blackrock Bracer", 40, 0, 0], ["Class relics for Components of Importance", 2, 0, 0]],
+       "where": "Lord Incendius (BRD), Pyroguard Emberseer (UBRS), Executor Asharell (level 62 elite, Burning Steppes), amulet bosses summoned in LBRS, Dire Maul East, Stratholme and Scholomance, then Lord Valthalak in UBRS"}
+    ]
+  },
+  "notes": {
+    "paladin": [
+      ["T0.5 versions", "Every Soulforge piece comes in Prot (Faceguard, Legguards…), Ret (Greathelm…) and Holy versions. You pick one at each turn-in, and Deliana sells the others."],
+      ["Ret hit", "8% stops misses on raid bosses. Precision 3/3 gives 3%, so gear needs 5%. Ranged-only hit does nothing for a Paladin."],
+      ["Prot Defense and threat", "440 Defense stops raid-boss crits (435 for level 62 dungeon bosses). 5/5 Anticipation gives 20, so gear needs 120. Spell damage drives threat."],
+      ["Tarnished Undermine Real", "Drops from bosses in BRD, LBRS, UBRS, Dire Maul, Scholomance and Stratholme; cap 250. Spend at Pix Xizzix in Booty Bay (28.4, 75.8). Ret buy order: cloak, ring, libram. Only one Pix trinket at a time."],
+      ["Check in game", "Lightforge drop sources and AH rarities come from Classic data."]
+    ],
+    "mage": [
+      ["Sorcerer's Regalia", "One version for both specs. 3pc 8 mp5; 4pc 5% chance on cast to restore 200 mana; 6pc +23 spell damage."],
+      ["Hit", "17% stops raid bosses resisting; 4% vs same-level mobs, 6% vs level 62 bosses. Precision 3/3 gives 6%. Forever has one hit stat, so plain-hit rings and trinkets work for spells. Resisted Fire spells don't crit or build Ignite."],
+      ["Fire priority", "Hit (to 17%) > spell power > crit (nearly equal) > Int > mp5 > Spirit."],
+      ["Arcane", "Int is worth more (Arcane Mind, Arcane Blast stacks). Arcane-only damage items help only this spec."],
+      ["Tarnished Undermine Real", "Drops from bosses in BRD, LBRS, UBRS, Dire Maul, Scholomance and Stratholme; cap 250. Pix Xizzix, Booty Bay (28.4, 75.8). Buy order: Arcanoweave Cloak, Channeler's Ring, Weakness Analyzer."],
+      ["Check in game", "Magister's (T0) drop sources and AH rarities come from Classic data."]
+    ],
+    "druid": [
+      ["T0.5 versions", "Feralheart comes in Guardian (tank), Feline (cat), Astral and Mender versions. You pick one at each turn-in, and Deliana sells the others. 4pc: chance for 10 Rage when hit; 6pc: 40 attack power."],
+      ["Bear Defense and hit", "440 Defense stops raid-boss crits (435 for level 62 bosses); all Defense above 300 comes from gear. Hit cap 8% for Maul, Lacerate and Primal Bite; Nature's Reach 2/2 gives 4%. Thick Hide turns Defense above 300 into armour."],
+      ["Cat", "Form damage scales with weapon DPS in Forever, so weapon upgrades matter a lot. Agility, Strength, hit (8% cap, 2% from talents), crit and expertise are all near the top."],
+      ["Leatherworking", "Grovekeeper pieces are BoE and Druid-only, but only one can be worn at a time. Some LW bindings aren't confirmed in Forever."],
+      ["Tarnished Undermine Real", "Drops from bosses in BRD, LBRS, UBRS, Dire Maul, Scholomance and Stratholme; cap 250. Pix Xizzix, Booty Bay (28.4, 75.8). Only one Pix trinket at a time."]
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0b0d">
+<title>Pre-BiS Ledger · WoW Forever</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/app.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <h1 class="title">Pre-BiS Ledger</h1>
+  <nav class="class-tabs" id="class-tabs" aria-label="Class"></nav>
+  <div class="sync" id="sync" role="status" aria-live="polite">
+    <span class="sync-dot"></span><span class="sync-text">Loading…</span>
+  </div>
+  <button type="button" class="help-btn" id="help-btn" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</button>
+</header>
+
+<div class="layout">
+  <aside class="side">
+    <section class="frame">
+      <div class="field">
+        <span class="label">Spec</span>
+        <div class="chips" id="spec-chips"></div>
+      </div>
+      <div class="field row">
+        <label class="level"><span class="label">My level</span>
+          <input type="number" id="max-level" min="1" max="60" step="1" inputmode="numeric" placeholder="–" aria-label="Your character's level">
+        </label>
+        <label class="toggle"><input type="checkbox" id="only-reachable"><span>Hide gear above it</span></label>
+      </div>
+      <div class="field">
+        <input type="search" id="search" placeholder="Search items, bosses, sources  ( / )" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="field">
+        <span class="label">Show</span>
+        <div class="chips" id="tier-chips"></div>
+      </div>
+      <div class="field toggles">
+        <label class="toggle"><input type="checkbox" id="hide-collected"><span>Hide collected</span></label>
+        <label class="toggle"><input type="checkbox" id="show-epics"><span>World-drop epics</span></label>
+      </div>
+    </section>
+    <section class="frame" id="nextup"></section>
+    <section class="frame" id="summary"></section>
+  </aside>
+
+  <main class="main">
+    <nav class="views" id="views" role="tablist"></nav>
+    <div id="view-body"></div>
+  </main>
+</div>
+
+<div class="help" id="help" hidden>
+  <div class="frame help-box" role="dialog" aria-label="Keyboard shortcuts">
+    <h2>Shortcuts</h2>
+    <dl>
+      <dt>/</dt><dd>Search</dd>
+      <dt>1 – 6</dt><dd>Checklist, Dungeons, Gear, T0.5, Reps, Notes</dd>
+      <dt>[ and ]</dt><dd>Previous / next class</dd>
+      <dt>g</dt><dd>Gear calculator: paste an item</dd>
+      <dt>?</dt><dd>Show or hide this</dd>
+      <dt>Esc</dt><dd>Close / leave a box</dd>
+    </dl>
+  </div>
+</div>
+</body>
+</html>

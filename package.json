@@ -1,0 +1,16 @@
+{
+  "name": "prebis",
+  "version": "2.0.0",
+  "private": true,
+  "description": "WoW Forever pre-BiS checklist, dungeon planner and gear calculator, behind Cloudflare Access.",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-data.mjs",
+    "test": "node scripts/check-data.mjs && node scripts/test-worker.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.40.0"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  // Pre-BiS Ledger: deployed by Cloudflare Workers Builds from the main branch.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "prebis",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "account_id": "c8b664604cfe9159861d03f1f41bfd91",
+
+  // Only reachable on the custom domain, which sits behind Cloudflare Access.
+  "routes": [{ "pattern": "prebis.vox-administratus.net", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+
+  // The page, scripts and class data. The Worker runs first so every response
+  // gets the security headers and only allow-listed paths are served.
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+
+  "kv_namespaces": [
+    // Per-login checklist state (key: state:v1:<email>).
+    { "binding": "PREBIS_STATE", "id": "1202b0155da24ddfb77da1088e0f2ca0" },
+    // Cache for the compact Forever item database and single-item Wowhead lookups.
+    { "binding": "ITEM_CACHE", "id": "b91ced15a0cd409cb73f1c9a32d3e2a3" }
+  ],
+
+  // Not secrets: the Access team domain and the application's audience tag.
+  "vars": {
+    "ACCESS_TEAM_DOMAIN": "https://vp026m3.cloudflareaccess.com",
+    "ACCESS_AUD": "dc5132c31c1e89eb8d31da8193c80e3444a473a3c4ecb9859ffc0eabd24915a8"
+  },
+
+  "observability": { "enabled": true }
+}
